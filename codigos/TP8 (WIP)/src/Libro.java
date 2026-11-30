@@ -36,14 +36,11 @@ public class Libro extends MaterialBibliografico{
         editor = nuevoEditor;
     }
 
-    public void MostrarInfoLibro(){
-        System.out.println("titulo: " + getTitulo());
-        System.out.println("año de publicacion: " + getAgnopublicacion());
-        System.out.println("tematica: " + getTematica());
-        System.out.println("editor: " + getEditor());
-        System.out.println("editorial: " + getEditorial());
-
-
+    @Override
+    public void mostrarInfo(){
+        super.mostrarInfo();
+        System.out.println("editor: " + editor);
+        System.out.println("editorial: " + editorial);
     }
 
 

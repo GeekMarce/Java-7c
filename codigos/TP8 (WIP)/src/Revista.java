@@ -27,10 +27,9 @@ public class Revista extends MaterialBibliografico{
     }
 
 
-    public void MostrarInfoRevista(){
-        System.out.println("Titulo: " + getTitulo());
-        System.out.println("Año de Publicacion: " + getAgnopublicacion());
-        System.out.println("tematica: " + getTematica());
-        System.out.println("Cantidad de Paginas: " + getcantPaginas());
+    @Override
+    public void mostrarInfo(){
+        super.mostrarInfo();
+        System.out.println("Cantidad de Paginas : " + getcantPaginas());
     }
 }
